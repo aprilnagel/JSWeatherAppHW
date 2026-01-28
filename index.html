@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>City Explorer</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <style>@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');</style>
+  </head>
+
+  <body>
+    <header>
+      <h1>City Explorer</h1>
+      <p>Search cities and view current weather & forecast</p>
+    </header>
+
+    <section class="search-section">
+      <input id="searchInput" type="text" placeholder="Search for a city..." />
+      <button id="searchBtn">Search</button>
+    </section>
+
+    <div class="unit-toggle">
+      <button id="unitF" class="unit-btn active">°F</button>
+      <button id="unitC" class="unit-btn">°C</button>
+    </div>
+
+    <section class="popular-cities">
+      <h2>Popular Cities</h2>
+      <div class="city-grid">
+        <button class="city-btn">Chicago</button>
+        <button class="city-btn">New York</button>
+        <button class="city-btn">Los Angeles</button>
+        <button class="city-btn">Tokyo</button>
+        <button class="city-btn">London</button>
+      </div>
+    </section>
+
+    <section id="cityDetails" class="details hidden">
+      <h2 id="cityName"></h2>
+
+      <div class="weather-box">
+        <div class="weather-content">
+          <h3>Current Weather</h3>
+          <p><strong>High:</strong> <span id="highTemp"></span></p>
+          <p><strong>Low:</strong> <span id="lowTemp"></span></p>
+          <p><strong>Humidity:</strong> <span id="humidity"></span></p>
+          <p><strong>Forecast:</strong> <span id="forecast"></span></p>
+        </div>
+      </div>
+
+      <div class="forecast-section">
+        <h3>5‑Day Forecast</h3>
+        <div id="forecastCards" class="forecast-cards"></div>
+      </div>
+    </section>
+
+    <section class="history">
+      <h2>Search History</h2>
+      <ul id="historyList"></ul>
+      <button id="clearHistoryBtn" class="clear-btn">Clear History</button>
+    </section>
+  </body>
+</html>
